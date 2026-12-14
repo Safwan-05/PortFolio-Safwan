@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Hafiz Muhammad Safwan Aamir — Software Engineering student at UET Taxila, Frontend & Python Developer, and AI Content Creator.">
+  <title>H.M. Safwan Aamir — Software Engineer & AI Content Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Background Ambient Grid & Warm Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="navbar">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#hero" class="nav-logo">Safwan<span class="accent-dot">.</span>Aamir</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="mailto:msafwanaamir07@gmail.com" class="nav-cta">Hire / Connect</a>
+        <button class="burger" id="burger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#about" class="mob-link">About</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#experience" class="mob-link">Experience</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#credentials" class="mob-link">Credentials</a>
+    <a href="#contact" class="mob-link">Contact</a>
+    <a href="mailto:msafwanaamir07@gmail.com" class="btn-primary mob-cta">Get in Touch</a>
+  </div>
+
+  <main>
+    <!-- Hero & Picture Section -->
+    <section id="hero" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill fade-in">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Software Engineering Roles</span>
+          </div>
+
+          <p class="hero-eyebrow fade-in delay-1">Software Engineer &amp; AI Content Creator</p>
+          <h1 class="hero-name fade-in delay-2">
+            Hafiz Muhammad<br>
+            <span class="accent-text">Safwan Aamir</span>
+          </h1>
+          <p class="hero-tagline fade-in delay-3">
+            Building digital experiences with clean code, data-driven intelligence, and creative precision.
+          </p>
+          <p class="hero-desc fade-in delay-3">
+            BSc Software Engineering student at UET Taxila (CGPA 3.52). Blending responsive web development and Python
+            engineering with modern AI-powered media workflows. Runner-up at HackXilla 2025.
+          </p>
+
+          <div class="hero-ctas fade-in delay-4">
+            <a href="#projects" class="btn-primary">
+              <span>View Featured Work</span>
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn-outline">Get in Touch</a>
+          </div>
+
+          <div class="hero-meta-links fade-in delay-4">
+            <a href="https://github.com/Safwan-05" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+              <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+              </svg>
+              <span>github.com/Safwan-05</span>
+            </a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/in/safwan-aamir-a49961381" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn Profile">
+              <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="meta-location">Taxila, Pakistan</span>
+          </div>
+        </div>
+
+        <!-- Dedicated Picture Section -->
+        <aside class="hero-portrait-wrap fade-in delay-2" aria-label="Profile Portrait">
+          <div class="portrait-frame">
+            <div class="portrait-corner corner-tl" aria-hidden="true"></div>
+            <div class="portrait-corner corner-br" aria-hidden="true"></div>
+
+            <div class="portrait-image-box" id="portraitBox">
+              <img src="profile.png" alt="Hafiz Muhammad Safwan Aamir — Software Engineer" class="portrait-img"
+                id="profileImg">
+              <div class="portrait-fallback" id="portraitFallback" aria-hidden="true">
+                <span class="fallback-monogram">SA</span>
+                <span class="fallback-note">profile.png</span>
+              </div>
+            </div>
+
+            <div class="portrait-caption">
+              <div class="portrait-caption-main">
+                <span class="caption-name">H.M. Safwan Aamir</span>
+                <span class="caption-role">BSc Software Engineering · UET Taxila</span>
+              </div>
+              <div class="portrait-badge">
+                <span class="badge-label">CGPA</span>
+                <span class="badge-value">3.52</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">About Me</div>
+          <h2 class="section-title">Motivated. Creative.<br>Always Learning.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a Software Engineering student at UET Taxila with a strong CGPA of 3.52, passionate about blending
+              technology with creativity — from building clean, responsive web applications to producing engaging digital
+              content using AI-powered tools.
+            </p>
+            <p>
+              As an active media team member, I have hands-on experience in video production, social media content
+              strategy, and AI content workflows. I'm constantly exploring the intersection of software engineering and
+              modern AI tools to deliver impactful, practical solutions.
+            </p>
+            <div class="about-actions">
+              <a href="#contact" class="btn-primary">Let's Connect</a>
+              <a href="#experience" class="btn-ghost">View Experience →</a>
+            </div>
+          </div>
+
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <div class="stat-num">3.52</div>
+              <div class="stat-desc">CGPA at UET Taxila</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">10+</div>
+              <div class="stat-desc">Projects Built</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2x</div>
+              <div class="stat-desc">Internships Completed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">#2</div>
+              <div class="stat-desc">HackXilla 2025 Runner-up</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">Technical Expertise</div>
+          <h2 class="section-title">Skills &amp; Platforms</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card skill-card--wide reveal">
+            <div class="skill-card-head">
+              <h3 class="skill-cat-title">Programming Languages &amp; Libraries</h3>
+              <span class="skill-cat-sub">Core Engineering Stack</span>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <span class="skill-name">HTML / CSS</span>
+                  <span class="skill-level">Proficient · 90%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-level">Intermediate · 68%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-width="68"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-level">Intermediate · 65%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-width="65"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <span class="skill-name">Java (OOP)</span>
+                  <span class="skill-level">Intermediate · 63%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-width="63"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <span class="skill-name">Pandas / NumPy</span>
+                  <span class="skill-level">Intermediate · 62%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-width="62"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <span class="skill-name">C++</span>
+                  <span class="skill-level">Intermediate · 60%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-width="60"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <h3 class="skill-cat-title">Tools, AI &amp; Creative Suite</h3>
+              <span class="skill-cat-sub">Development &amp; Production</span>
+            </div>
+            <div class="tag-cloud">
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">MS Office</span>
+              <span class="tag">Canva</span>
+              <span class="tag">ChatGPT</span>
+              <span class="tag">Claude AI</span>
+              <span class="tag">Gemini</span>
+              <span class="tag">VEO3</span>
+              <span class="tag">ElevenLabs</span>
+              <span class="tag">CapCut</span>
+              <span class="tag">InShot</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <h3 class="skill-cat-title">Professional Competencies</h3>
+              <span class="skill-cat-sub">Collaboration &amp; Delivery</span>
+            </div>
+            <div class="tag-cloud">
+              <span class="tag">Oral Communication</span>
+              <span class="tag">Technical Writing</span>
+              <span class="tag">Teamwork</span>
+              <span class="tag">Problem-Solving</span>
+              <span class="tag">Quick Learner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">Work History</div>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <div class="timeline-period">Mar 2026 — Apr 2026</div>
+                  <h3 class="timeline-role">C++ Programming Intern</h3>
+                  <div class="timeline-company">Code Alpha · Hybrid</div>
+                </div>
+                <span class="timeline-badge">Internship</span>
+              </div>
+              <p class="timeline-desc">
+                Implemented C++ programs focusing on data structures and algorithmic problem-solving. Strengthened core
+                programming skills through hands-on tasks with real deliverables.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <div class="timeline-period">Feb 2026 — Mar 2026</div>
+                  <h3 class="timeline-role">Frontend Web Development Intern</h3>
+                  <div class="timeline-company">Code Alpha · Hybrid</div>
+                </div>
+                <span class="timeline-badge">Internship</span>
+              </div>
+              <p class="timeline-desc">
+                Worked on real-world frontend projects using HTML, CSS, and JavaScript. Developed responsive web
+                interfaces and strengthened practical UI development skills in a professional environment.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <div class="timeline-period">2024 — Present</div>
+                  <h3 class="timeline-role">Media Team Member — Content &amp; Videography</h3>
+                  <div class="timeline-company">University Society · UET Taxila</div>
+                </div>
+                <span class="timeline-badge">Leadership &amp; Media</span>
+              </div>
+              <p class="timeline-desc">
+                Produced and edited video content for university events. Handled videography and post-production using
+                CapCut and InShot. Created social media content with AI tools including ChatGPT, Claude, and Gemini.
+                Collaborated on YouTube automation projects and managed content pipelines for consistent publishing.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">Featured Work</div>
+          <h2 class="section-title">Selected Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <span class="project-type">Capstone · AI Platform</span>
+            </div>
+            <h3 class="project-name">ClinicFlo</h3>
+            <p class="project-desc">
+              Building an AI-powered clinic management platform (clinicflo.me) as a capstone project, integrating
+              AI-driven features into real-world clinic workflows.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">AI / ML</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <span class="project-type">Data Analytics</span>
+            </div>
+            <h3 class="project-name">IPL Cricket Data Analysis Dashboard</h3>
+            <p class="project-desc">
+              Built and deployed an interactive dashboard analyzing IPL cricket data, visualizing team and player
+              performance trends using Pandas and Matplotlib.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Pandas</span>
+              <span class="project-tag">Matplotlib</span>
+              <span class="project-tag">Streamlit</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-num">03</span>
+              <span class="project-type">Deep Learning</span>
+            </div>
+            <h3 class="project-name">MNIST Neural Network from Scratch</h3>
+            <p class="project-desc">
+              Implemented a 2-layer neural network using only NumPy, with manually coded forward propagation,
+              backpropagation, and gradient descent, reaching 89.4% test accuracy on MNIST digit classification.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">NumPy</span>
+              <span class="project-tag">Matplotlib</span>
+            </div>
+          </article>
+
+          <article class="project-card project-card--more">
+            <div class="project-top">
+              <span class="project-num more-num">+10</span>
+              <span class="project-type">Open Source</span>
+            </div>
+            <h3 class="project-name">Many More Projects</h3>
+            <p class="project-desc">
+              10+ projects spanning web development, OOP applications, algorithmic challenges, and AI-assisted content
+              tools. Always building, always experimenting.
+            </p>
+            <div class="project-more-footer">
+              <div class="more-tags">
+                <span class="project-tag">Web Dev</span>
+                <span class="project-tag">OOP</span>
+                <span class="project-tag">Algorithms</span>
+                <span class="project-tag">AI Tools</span>
+              </div>
+              <a href="https://github.com/Safwan-05" target="_blank" rel="noopener noreferrer" class="more-cta">
+                <span>Explore on GitHub</span>
+                <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                  aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications, Achievements & Education -->
+    <section id="credentials" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">Recognition &amp; Academics</div>
+          <h2 class="section-title">Certifications, Honors &amp; Education</h2>
+        </div>
+
+        <div class="ach-grid">
+          <div class="ach-card">
+            <div class="ach-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z" />
+                <path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3" />
+              </svg>
+            </div>
+            <div>
+              <div class="ach-kicker">Achievement</div>
+              <h3 class="ach-title">Runner-up — HackXilla 2025</h3>
+              <div class="ach-sub">UET Taxila · Smart Energy Hybrid Grids</div>
+            </div>
+          </div>
+
+          <div class="ach-card">
+            <div class="ach-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div>
+              <div class="ach-kicker">Education</div>
+              <h3 class="ach-title">BSc Software Engineering</h3>
+              <div class="ach-sub">UET Taxila · 2024–2028 · CGPA 3.52</div>
+            </div>
+          </div>
+
+          <div class="ach-card">
+            <div class="ach-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </div>
+            <div>
+              <div class="ach-kicker">Education</div>
+              <h3 class="ach-title">FSc Pre-Engineering</h3>
+              <div class="ach-sub">Kips College, Wah Cantt · 89%</div>
+            </div>
+          </div>
+
+          <div class="ach-card">
+            <div class="ach-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <div>
+              <div class="ach-kicker">Certification</div>
+              <h3 class="ach-title">Front-End Web Development</h3>
+              <div class="ach-sub">SAMZ Technologies</div>
+            </div>
+          </div>
+
+          <div class="ach-card">
+            <div class="ach-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <rect x="2" y="7" width="20" height="14" rx="2" />
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+              </svg>
+            </div>
+            <div>
+              <div class="ach-kicker">Certification</div>
+              <h3 class="ach-title">Business Website</h3>
+              <div class="ach-sub">HP Life</div>
+            </div>
+          </div>
+
+          <div class="ach-card">
+            <div class="ach-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="12" cy="12" r="1" />
+              </svg>
+            </div>
+            <div>
+              <div class="ach-kicker">Certification</div>
+              <h3 class="ach-title">Target Audience</h3>
+              <div class="ach-sub">HP Life</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-wrap">
+        <div class="section-label reveal">Let's Connect</div>
+        <h2 class="section-title reveal">Ready to Work<br>Together?</h2>
+        <p class="contact-desc reveal">
+          Whether you have a project in mind, an internship opportunity, or just want to connect — my inbox is always
+          open.
+        </p>
+
+        <div class="contact-links reveal">
+          <a href="mailto:msafwanaamir07@gmail.com" class="contact-link">
+            <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            <span>msafwanaamir07@gmail.com</span>
+          </a>
+
+          <a href="tel:+923205674582" class="contact-link">
+            <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z" />
+            </svg>
+            <span>+92-320-5674582</span>
+          </a>
+
+          <a href="https://github.com/Safwan-05" class="contact-link" target="_blank" rel="noopener noreferrer">
+            <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+            </svg>
+            <span>GitHub</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/safwan-aamir-a49961381" class="contact-link" target="_blank"
+            rel="noopener noreferrer">
+            <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+
+        <div class="contact-cta-group reveal">
+          <a href="mailto:msafwanaamir07@gmail.com" class="btn-primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+              aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            <span>Send a Message</span>
+          </a>
+          <button type="button" class="btn-outline" id="copyEmailBtn" data-email="msafwanaamir07@gmail.com">
+            <span>Copy Email</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="logo">Safwan<span class="accent-dot">.</span>Aamir</div>
+      <div>H.M. Safwan Aamir · Taxila, Pakistan</div>
+      <div>© 2026 — Built with precision &amp; passion</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
